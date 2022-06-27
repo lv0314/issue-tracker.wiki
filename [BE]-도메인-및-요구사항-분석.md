@@ -21,3 +21,6 @@ Post- 추가: request) 레이블 id, 레이블 이름, 레이블 내용, 배경�
 Get- 불러오기: response) List 마일스톤{제목,내용,완료일 일정}, 레이블 개수
 Path- 편집: request) 마일스톤 id, 마일스톤 제목, 마일스톤 내용 / response) List 마일스톤{제목,내용,완료일 일정, 관련이슈들 상태}
 Post- 추가: request) 마일스톤 id, 마일스톤 제목, 마일스톤 내용 / response) List 마일스톤{제목,내용,완료일 일정, 관련이슈들  상태}
+
+## 연관관계 설계도
+![image](https://user-images.githubusercontent.com/59153422/175990736-8afc8aa0-cb57-4801-9f76-d7a44896952a.png)
