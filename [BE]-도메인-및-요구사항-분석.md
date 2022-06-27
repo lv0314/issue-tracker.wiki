@@ -14,8 +14,8 @@ Path- 제목 편집: request) 이슈 id, 이슈 제목
 
 4. 레이블 목록
 Get- 불러오기: response) List 레이블{이름,내용,색}, 마일스톤 개수
-Path- 편집: request) 레이블 id, 레이블 이름, 레이블 내용, 색 / response) List 레이블{이름,내용,색}
-Post- 추가: request) 레이블 id, 레이블 이름, 레이블 내용, 색 / response) List 레이블{이름,내용,색}
+Path- 편집: request) 레이블 id, 레이블 이름, 레이블 내용, 배경색, 폰트색 / response) List 레이블{이름,내용,색}
+Post- 추가: request) 레이블 id, 레이블 이름, 레이블 내용, 배경색, 폰트색 / response) List 레이블{이름,내용,색}
  
 5. 마일스톤 목록
 Get- 불러오기: response) List 마일스톤{제목,내용,완료일 일정}, 레이블 개수
