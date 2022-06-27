@@ -5,10 +5,10 @@ Get- 이슈 목록 페이지 불러오기: response) List{상태,제목,레이�
 (열린이슈,닫힌이슈 개수도 전해주는게 좋을까?)
 
 2. 새로운 이슈 작성
-Post- 완료 버튼: request) 제목,코멘트{작성자id,작성자 이름,내용,첨부이미지 리소스},List담당자,List레이블,List마일스톤
+Post- 완료 버튼: request) 제목,코멘트{작성자id,작성자 이름,내용,첨부이미지 리소스,작성시간},List담당자,List레이블,List마일스톤
 
 3. 이슈 상세 (해당 이슈 정보 가져오기)
-Get- 불러오기: request) 이슈 id,여는자 id / response) 제목,List 코멘트{작성자id,작성자 이름,내용,첨부이미지 리소스},List담당자,List레이블,List마일스톤,알림{열은사람 내용,당시 코멘트 개수 등)
+Get- 불러오기: request) 이슈 id,여는자 id / response) 제목,List 코멘트{작성자id,작성자 이름,내용,첨부이미지 리소스,작성시간},List담당자,List레이블,List마일스톤,알림{열은사람 내용,당시 코멘트 개수 등)
 Post- 코멘트 작성: request) 이슈 id, 코멘트{작성자id,작성자 이름,내용,첨부이미지 리소스},List담당자,List레이블,List마일스톤
 Path- 제목 편집: request) 이슈 id, 이슈 제목
 
