@@ -1,3 +1,38 @@
+## HTTP API 설계
+
+#### OAUTH API
+|http Method|URL| 역할 |
+| -- | -- | -- |
+| GET | /login/oauth/{provider}?code={Authorization Code} | 로그인 |
+| GET | /refresh | 리프레쉬 토큰 검증 및 액세스 토큰 갱신 |
+
+### 요청 예시
+
+#### `GET {퍼블릭 IP 주소}:8080/login/oauth/{provider}?code={Authorization Code}`
+```
+// 응답 json
+{
+    "id": 1,
+    "name": "Sunullo",
+    "email": null,
+    "imageUrl": "https://avatars.githubusercontent.com/u/59153422?v=4",
+    "role": "GUEST",
+    "tokenType": "Bearer",
+    "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwiaWF0IjoxNjU2MzgwMjU2LCJleHAiOjE2NTYzODAyNjZ9.vEmRTLOtHKkWQP6uDG2au8rdykGAiwujQsRJjukeRgo",
+    "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJZJz1iXHUwMDEx77-977-9IiwiaWF0IjoxNjU2MzgwMjU2LCJleHAiOjE2NTYzODAyNjZ9.3i-EAUnoU2x6KBhlqFGPsPlcOSg587xOAuN5szHCGYs"
+}
+```
+
+#### TODO `GET {퍼블릭 IP 주소}:8080/refresh`
+```
+// TODO 요청
+
+// TODO 응답
+
+```
+
+
+
 ## 요구사항
 
 1. 로그인 후 이슈 목록 페이지
