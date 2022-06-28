@@ -6,6 +6,14 @@
 | GET | /login/oauth/{provider}?code={Authorization Code} | 로그인 |
 | GET | /refresh | 리프레쉬 토큰 검증 및 액세스 토큰 갱신 |
 
+<br>
+
+| provider | 요청 입력 값 |
+| -- | -- |
+| 깃헙 | github |
+| 구글 | google|
+| 네이버 | naver|
+
 ### 요청 예시
 
 #### `GET {퍼블릭 IP 주소}:8080/login/oauth/{provider}?code={Authorization Code}`
